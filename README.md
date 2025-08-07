@@ -7,19 +7,29 @@ This project showcases a basic microservices architecture, useful for learning h
 
 nginx-reverse-proxy/
 │
+
 ├── app1/
-│ └── app.py
-│ └── Dockerfile
-│
+
+ ├── app.py
+   ├── Dockerfile
+
+
 ├── app2/
-│ └── app.py
-│ └── Dockerfile
-│
+
+  ├── app.py
+   ├── Dockerfile
+
+
 ├── nginx/
-│ └── default.conf
-│
+
+
+└── default.conf
+
+
 ├── docker-compose.yml
+
 └── README.md
+
 
 
 ## How It Works
